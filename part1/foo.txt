@@ -4,7 +4,7 @@ Make some changes to this file.
 
 Maybe fill this out?
 
-* The best text editor is ______
-* The best kind of phone is _______
-* The best superhero is ___________
 * The best operating system is TempleOS
+* The best text editor is ed -- the standard editor
+* The best kind of phone is the cheapest iPhone
+* The best superhero is bicycle repair man
